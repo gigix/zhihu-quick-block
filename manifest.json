@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "知乎快速拉黑",
+  "version": "0.1.0",
+  "description": "在知乎用户悬停卡片里加一个红色“拉黑”按钮，一键拉黑。",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.zhihu.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

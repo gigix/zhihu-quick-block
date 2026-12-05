@@ -1,0 +1,23 @@
+/* 知乎快速拉黑 - 按钮样式 */
+button[data-zhihu-quick-block-injected] {
+  display: block;
+  width: calc(100%);
+  padding: 8px 0;
+  margin: 8px 0 4px;
+  padding: 8px 0;
+  border: 1px solid #d32f2f;
+  border-radius: 4px;
+  background: #d32f2f;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+button[data-zhihu-quick-block-injected]:hover {
+  background: #b71c1c;
+}
+button[data-zhihu-quick-block-injected]:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
